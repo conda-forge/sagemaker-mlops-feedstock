@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.32.0"
+  version: "1.33.0"
 
 package:
   name: sagemaker-mlops
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sagemaker-mlops/sagemaker_mlops-${{ version }}.tar.gz
-  sha256: d756d2ba37729d6a04f9930f27590e654e843da1566ac2c0daefa167e7aca45a
+  sha256: 4fae8dfb17b56d6723955993b96f771a056345d2d47dbc1d6d58af41951d4c9e
 
 build:
   number: 0
